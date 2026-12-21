@@ -1,0 +1,13 @@
+{
+  "users": 14000,
+  "events": 189142,
+  "activation_rate_pct": 32.2,
+  "published_pct": 33.6,
+  "converted_pct_of_signups": 6.1,
+  "median_hours_to_publish": 38.8,
+  "biggest_dropoff_step": "Converted*",
+  "biggest_dropoff_step_conversion_pct": 37.1,
+  "retention_w1_pct": 56.9,
+  "retention_w4_pct": 32.3,
+  "retention_w8_pct": 17.9
+}
